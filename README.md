@@ -1,19 +1,23 @@
 # Speco
 
-(c) Copyright 2025 Warwick Molloy
+(c) Copyright 2025-2026 Warwick Molloy
 
 A research project to use markdown spec files as input to AI agents
 for safe and auditable AI-accelerated development.
 
-**EXPERIMENTAL**
+## Markdown authoring Tool
 
-## Hypothesis
+Not everyone writes markdown in their sleep. This tool is for those people who need to write
+specs and context documentation that will be used with AI Agents for active development.
 
-Using a deliberate method of writing specifications for code, unit test specifications and integration test specifications, AI agents can be prompted from these checked-in project files, leading to code generation via AI that can be repeated and improved upon.
+## Watch this space
 
-## Processes to develop
+The tool will be written as a cross-platform document editor.
 
-1. system composition from multiple specs
+# History
 
-2. Developing or evolving components over time, through spec increments or modifications.
+The original hypothesis was that Markdown could be used as a spec source and might need an MCP server
+to feed the specs markdown to the AI Agent. This became unnecessary quickly as Agents started to slurp
+up markdown readily and greedily, looking for context.
+
 

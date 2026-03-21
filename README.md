@@ -10,6 +10,8 @@ for safe and auditable AI-accelerated development.
 Not everyone writes markdown in their sleep. This tool is for those people who need to write
 specs and context documentation that will be used with AI Agents for active development.
 
+This project is now licensed under Apache License V2.
+
 ## Watch this space
 
 The tool will be written as a cross-platform document editor.
@@ -20,4 +22,4 @@ The original hypothesis was that Markdown could be used as a spec source and mig
 to feed the specs markdown to the AI Agent. This became unnecessary quickly as Agents started to slurp
 up markdown readily and greedily, looking for context.
 
-
+The original MCP server was licensed under MIT.

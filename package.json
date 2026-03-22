@@ -1,0 +1,29 @@
+{
+  "name": "@wazaamo-agent-tools/speco",
+  "version": "0.1.0",
+  "description": "A tool for writing markdown files as a product specification for Agentic Agile development.",
+  "keywords": [
+    "Markdown",
+    "editor",
+    "agile",
+    "agentic"
+  ],
+  "homepage": "https://github.com/WazzaMo/speco#readme",
+  "bugs": {
+    "url": "https://github.com/WazzaMo/speco/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WazzaMo/speco.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Warwick Molloy",
+  "type": "esm",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

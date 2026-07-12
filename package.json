@@ -1,7 +1,7 @@
 {
   "name": "@wazaamo-agent-tools/speco",
   "version": "0.1.0",
-  "description": "A tool for writing markdown files as a product specification for Agentic Agile development.",
+  "description": "A tool for writing markdown spec files for safe and auditable AI-accelerated development.",
   "keywords": [
     "Markdown",
     "editor",

@@ -1,27 +1,35 @@
 # Agent Guidance (AGENTS.md)
 
-This document provides essential context and instructions for AI agents working on this project.
+This document is the entry point for AI agents working on Speco. It links to
+the authoritative convention docs rather than duplicating them.
 
 ## Project Vision
-The goal is to build a simple, clean Markdown editor for business users that enables them to prepare context and documentation for AI agents to turn into code. It should be Git-compatible but user-friendly.
 
-## Coding Standards (Clean Code)
-- **Small Files:** Aim for 100-300 lines per file.
-- **Small Functions:** Break down functions longer than 50 lines.
-- **SOLID Principles:** Favor composition over inheritance and interfaces over concrete classes.
-- **Self-Documenting:** Use meaningful names and JSDoc (`/** ... */`) for classes, interfaces, and functions.
-- **TypeScript Imports:** Add an empty line after multi-line import blocks.
-- **Tests:** Prefer many small test files over few large ones (max 400-800 lines per file).
+Speco is a research project to use markdown spec files as input to AI agents
+for safe and auditable AI-accelerated development. The goal is a simple, clean
+Markdown editor for business users that enables them to prepare context and
+spec documentation for AI agents to turn into code. It should be Git-compatible
+but user-friendly.
+
+See [project context](./docs/project-context.md) for product requirements and
+technical direction.
+
+## Coding Standards
+
+Follow [clean code](./docs/clean-code.md) for file size, SOLID principles,
+TypeScript import style, JSDoc, and test organisation.
 
 ## Documentation Standards
-- **Readability:** Markdown must be readable as a plain text file.
-- **Spacing:** Use empty lines before and after headings and between paragraphs.
-- **Headings:** Use H1-H4. Use H1 for new sections. Prefer headings over bold text for emphasis.
-- **Mermaid:** Use Mermaid for diagrams where helpful.
-- **Long Content:** Prefer H3/H4 headings with paragraphs over tables for long-form descriptions.
+
+Follow [doc guide](./docs/doc-guide.md) for markdown formatting, spacing,
+headings, Mermaid usage, and file naming conventions.
 
 ## File Naming Conventions
-- **Notes:** `docs/notes/{YYYY-MM-DD}-{kind}-{name}.md` (Kinds: `plan`, `coding`, `bug`, `todo`, `concern`, `test`, `other`)
-- **Release Notes:** `docs/release-notes/{semver}-Release-{date}.md`
-- **Stories:** `docs/stories/{epic|story}-{feature-name}-{component}-{description}.md`
-- **Bugs:** `docs/notes/{YYYY-MM-DD-id}-bug-{short-description}.md`
+
+See [doc guide](./docs/doc-guide.md) for full rules. Summary:
+
+- **Notes:** `docs/notes/{YYYY-MM-DD}-{kind}-{name}.md` (kinds: `plan`, `coding`, `bug`, `todo`, `concern`, `test`, `other`)
+- **Features:** `docs/features/feature-{n}-{short-name}.md`
+- **Release notes:** `docs/release-notes/{semver}-Release-{date}.md` (e.g. `1.0.0-Release-2026-07-12.md`)
+- **Stories:** `docs/stories/{epic|story}-{feature-name}-{component}-{description}.md` (e.g. `docs/stories/story-basic-editing-file-explorer-tree-view.md`)
+- **Bugs:** `docs/notes/{YYYY-MM-DD}-bug-{short-description}.md`

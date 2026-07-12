@@ -1,6 +1,6 @@
 # Speco
 
-(c) Copyright 2025-2026 Warwick Molloy
+(c) Copyright 2026 onwards Warwick Molloy
 
 A research project to use markdown spec files as input to AI agents
 for safe and auditable AI-accelerated development.
@@ -13,7 +13,8 @@ specs and context documentation that will be used with AI agents for active deve
 This project is now licensed under Apache License V2.
 
 See the `docs/` directory for internal conventions regarding [clean code](./docs/clean-code.md),
-[internal docs](./docs/doc-guide.md) and [project context](./docs/project-context.md).
+[internal docs](./docs/doc-guide.md), [project context](./docs/project-context.md),
+[agent guidance](./AGENTS.md), [notes](./docs/notes/), and [features](./docs/features/).
 
 ## Watch this space
 

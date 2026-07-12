@@ -2,7 +2,7 @@
 
 ## Copyright
 
-(c) Copyright 2025-2026 Warwick Molloy.
+(c) Copyright 2026 onwards Warwick Molloy.
 Contribution to this project is supported and contributors will be recognised.
 Created by Warwick Molloy Feb 2026.
 

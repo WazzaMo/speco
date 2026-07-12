@@ -12,6 +12,9 @@ specs and context documentation that will be used with AI Agents for active deve
 
 This project is now licensed under Apache License V2.
 
+See the `docs/` directory for internal conventions regarding [clean code](./docs/clean-code.md),
+[internal docs](./docs/doc-guide.md) and [project context](./docs/project-context.md).
+
 ## Watch this space
 
 The tool will be written as a cross-platform document editor.

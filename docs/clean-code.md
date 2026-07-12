@@ -1,14 +1,15 @@
-# Coding convention
+# Clean Code
+
+## Copyright
+
+(c) Copyright 2025-2026 Warwick Molloy.
+Contribution to this project is supported and contributors will be recognised.
+Created by Warwick Molloy Feb 2026.
 
 ## Why?
 
-So contributors and Agents know what code is expected to look like in the HQ.
-
-# Copyright
-
-(c) Copyright 2026 Warwick Molloy.
-Contribution to this project is supported and contributors will be recognised.
-Created by Warwick Molloy Feb 2026.
+So contributors and AI agents know what code is expected to look like in this
+repository.
 
 # General Principles
 
@@ -23,9 +24,11 @@ Then the program is a composition of the files and the hierarchy of the project
 is easier to see, overall. Of course, this should better suits the context 
 window of AI agents - there's an interesting experiment there...
 
-> **It should be light and compact so it fits in the pocket of any agent.**
+> **It should be light and compact so it fits in the pocket of any AI agent.**
 
-# Clean Code
+# Object-oriented code
+
+## Clean code principles from Robert Martin
 
 Where object-oriented code makes sense (does not always),
 the following should be observed.
@@ -45,7 +48,7 @@ language supports interfaces, that is the best path
 for creating objects with the same protocol.
 
 Polymorphism as a last resort and only when it really
-adds readibility and keeps things simple.
+adds readability and keeps things simple.
 
 ## Readability
 
@@ -54,7 +57,7 @@ are one after the other without some break inbetween.
 
 ### Single line example
 
-```TypeScript
+```typescript
 // a stream of single-line imports reads well..
 import A from B;
 import D from E;
@@ -62,7 +65,7 @@ import D from E;
 
 ### Multi-line example
 
-```TypeScript
+```typescript
 // Multi line imports need space afterwards, to break them up
 import {
     FooClass,
@@ -98,7 +101,7 @@ as simple and as dedicated as possible.
 ## Descriptive comments for self-describing code.
 
 In TypeScript the /** ... */ document comment is very useful.
-You can add meaning parameters, return types and other annotations
+You can add meaningful parameters, return types and other annotations
 on each class, interface and function.
 
 ```typescript

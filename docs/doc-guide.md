@@ -72,6 +72,10 @@ Notes can have one of the following kinds...
 7. other - when nothing else fits
 
 
+The directories below (`docs/notes`, `docs/release-notes`, `docs/features`, and
+`docs/stories`) are part of the planned documentation layout and are created as
+the project grows.
+
 Notes are held in the `docs/notes` directory and follow this document guide for formatting.
 A note should be prefixed with the date in YYYY-MM-DD format, the kind (above) and have
 a meaningful name indicating the essential topic of the note.
@@ -88,7 +92,7 @@ Release notes are held in `docs/release-notes` and follow the formatting rules i
 guide. Their naming convention is {semver}-Release-{date}.md where "semver" means semantic versioning
 with Major.Minor.Revision numbers and date is in YYYY-MM-DD format.
 
-Describe what new features was added in the commits that resulted in this release.
+Describe what new features were added in the commits that resulted in this release.
 
 Release notes can collect information from a sequence of notes (docs/notes) where there are
 notes of kinds in a series:
@@ -122,10 +126,11 @@ which is part of the final system.
 
 ## Bugs
 
-Some sub agents are directed to find bugs during unit and integration
+Some AI subagents are directed to find bugs during unit and integration
 testing and work to validate that the bugs are repeatable.
 
-When bugs are found, write it up in a bugs note (see kind above) docs/notes/{YYYY-MM-DD-id}-bug-{short-description}.md
+When bugs are found, write it up as a bug note (see kind above) using the
+general naming convention: `docs/notes/{YYYY-MM-DD}-bug-{short-description}.md`
 
 It should cover:
 

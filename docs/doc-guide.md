@@ -2,7 +2,7 @@
 
 ## Copyright
 
-(c) Copyright 2025-2026 Warwick Molloy.
+(c) Copyright 2026 onwards Warwick Molloy.
 Contribution to this project is supported and contributors will be recognised.
 Created by Warwick Molloy Feb 2026.
 
@@ -57,6 +57,19 @@ List of labelled infos:
 
 # Purposeful Markdown
 
+Documentation is organised under `docs/`. The layout below shows which
+directories exist now and which are planned.
+
+| Directory | Status |
+|-----------|--------|
+| `docs/notes` | Existing |
+| `docs/features` | Existing |
+| `docs/release-notes` | Planned |
+| `docs/stories` | Planned |
+
+AI agents should start with [AGENTS.md](../AGENTS.md) at the repository root,
+which links to this guide and the other convention docs.
+
 ## Notes
 
 Notes can have one of the following kinds...
@@ -73,6 +86,8 @@ Notes can have one of the following kinds...
 
 
 Notes are held in the `docs/notes` directory and follow this document guide for formatting.
+Notes and features should use a `## Copyright` block after the title, matching the
+convention in the core docs.
 A note should be prefixed with the date in YYYY-MM-DD format, the kind (above) and have
 a meaningful name indicating the essential topic of the note.
 
@@ -85,10 +100,11 @@ produced in the planning and development cycle.
 ## Release Notes
 
 Release notes are held in `docs/release-notes` and follow the formatting rules in this document
-guide. Their naming convention is {semver}-Release-{date}.md where "semver" means semantic versioning
-with Major.Minor.Revision numbers and date is in YYYY-MM-DD format.
+guide. Their naming convention is `{semver}-Release-{date}.md` where semver means
+semantic versioning with Major.Minor.Revision numbers and date is in YYYY-MM-DD
+format. For example: `1.0.0-Release-2026-07-12.md`.
 
-Describe what new features was added in the commits that resulted in this release.
+Describe what new features were added in the commits that resulted in this release.
 
 Release notes can collect information from a sequence of notes (docs/notes) where there are
 notes of kinds in a series:
@@ -104,16 +120,25 @@ For product-led engineering, features can be described and documented
 in a way to focus on consistent definitions with use cases
 and acceptance criteria that gives intent around user impact.
 
-They will be found in `docs/features`
+They will be found in `docs/features`.
+
+Feature files follow the naming convention
+`docs/features/feature-{n}-{short-name}.md`, where `{n}` is a sequential number
+and `{short-name}` describes the feature topic. For example:
+`docs/features/feature-1-basic-editing.md`.
+
+Each feature should include use cases and acceptance criteria.
 
 ## Epics and Stories
 
 User stories may be created in the project when breaking down
 features into smaller, buildable components.
 
-These are to be written into `docs/stories/`
+These are to be written into `docs/stories/`.
 
-Write requirements to docs/stories/{epic|story}-{feature-name}-{component}-{description}.md
+Write requirements to `docs/stories/{epic|story}-{feature-name}-{component}-{description}.md`,
+using either `epic` or `story` as the prefix. For example:
+`docs/stories/story-basic-editing-file-explorer-tree-view.md`.
 
 Stories should be used to take the intention written in a feature
 and turn it into a set of epics and stories that should be used
@@ -122,10 +147,11 @@ which is part of the final system.
 
 ## Bugs
 
-Some sub agents are directed to find bugs during unit and integration
+Some AI subagents are directed to find bugs during unit and integration
 testing and work to validate that the bugs are repeatable.
 
-When bugs are found, write it up in a bugs note (see kind above) docs/notes/{YYYY-MM-DD-id}-bug-{short-description}.md
+When bugs are found, write it up as a bug note (see kind above) using the
+general naming convention: `docs/notes/{YYYY-MM-DD}-bug-{short-description}.md`
 
 It should cover:
 

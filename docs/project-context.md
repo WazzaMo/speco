@@ -8,12 +8,19 @@ Created by Warwick Molloy Feb 2026.
 
 # Overview
 
+**Speco** is a research project to use markdown spec files as input to AI agents
+for safe and auditable AI-accelerated development. The tool will be a
+cross-platform document editor for people who need to write specs and context
+documentation without living in raw markdown.
+
 The project should be convenient for business users, unfamiliar with Markdown,
 to use for the authoring and preparation of context, product docs, feature
-descriptions and other documentation that software engineers, hungry and angry
-can use AI agents to turn into magnificent code.
+descriptions, spec files, and other documentation that software engineers can
+use with AI agents to turn into magnificent code.
 
-The goals of this tool are to support document writing and note taking.
+The goals of this tool are to support document writing, spec authoring, and
+note taking. See [internal docs](./doc-guide.md) for formatting conventions
+and [clean code](./clean-code.md) for coding expectations.
 
 ## User Experience
 

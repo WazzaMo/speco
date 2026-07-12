@@ -16,6 +16,31 @@ See the `docs/` directory for internal conventions regarding [clean code](./docs
 [internal docs](./docs/doc-guide.md), [project context](./docs/project-context.md),
 [agent guidance](./AGENTS.md), [notes](./docs/notes/), and [features](./docs/features/).
 
+## Development
+
+Prerequisites: Node.js 24.x (see `.node-version`).
+
+```bash
+npm install
+npm run dev
+```
+
+Other commands:
+
+```bash
+npm run build    # compile main, preload, and renderer to out/
+npm run test     # run unit tests (Vitest)
+npm run lint     # run ESLint
+npm run dist     # build installable packages with electron-builder (ASAR enabled)
+```
+
+The application source lives under `src/`:
+
+- `src/main/` — Electron main process and filesystem IPC
+- `src/preload/` — secure bridge exposed to the renderer
+- `src/renderer/` — React + Material UI interface
+- `src/shared/` — shared types and IPC channel names
+
 ## Watch this space
 
 The tool will be written as a cross-platform document editor.
